@@ -75,3 +75,5 @@ kubectl get nexusrepositories -A -o json | jq -r '.items[] | . as $i | .spec | t
   identity must use its own.
 - Whoever may write these kinds can make the operator or Nexus send Secrets of the namespace to an address in the
   resource. See [security.md](security.md).
+
+<!-- tools-cache verification -->
